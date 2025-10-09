@@ -125,8 +125,6 @@
   </div>
 </section>
 
-
-
 <!-- Contact Section -->
 <section class="bg-yellow-400 py-20 px-6" id="contact">
     <h2 class="text-4xl font-bold mb-6 text-center">Get in Touch</h2>
